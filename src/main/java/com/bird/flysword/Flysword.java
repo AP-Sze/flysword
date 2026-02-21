@@ -116,6 +116,9 @@ public final class Flysword extends JavaPlugin {
         
         // 註冊智能飛劍數學計算指令 (管理員使用)
         getCommand("smartsword").setExecutor(new com.bird.flysword.utils.SmartSwordCommand(this));
+        
+        // 註冊生理學文字稿關鍵點提取指令 (管理員使用)
+        getCommand("flyswordtranscript").setExecutor(new com.bird.flysword.commands.TranscriptCommand(this));
 
         // 註冊監聽器
         getServer().getPluginManager().registerEvents(new FlyswordListener(this), this);

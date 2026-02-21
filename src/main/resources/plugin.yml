@@ -63,6 +63,11 @@ commands:
     usage: /smartsword [auto|manual|preset|calculate|test|info]
     permission: flysword.admin
     permission-message: 你沒有權限使用這個指令！
+  flyswordtranscript:
+    description: 從生理學文字稿提取關鍵點
+    usage: /flyswordtranscript [analyze] <檔案名稱>
+    permission: flysword.admin
+    permission-message: 你沒有權限使用這個指令！
 
 permissions:
   flysword.admin:
